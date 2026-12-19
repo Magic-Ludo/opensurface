@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "05-calendar",
+  "prompt": "My next calendar events.",
+  "source": "cal = Query(\"calendar.next\", {}, {events: [{summary: \"Sample: team stand-up\", date: \"2030-01-03\", time: \"09:00\", allDay: false, location: \"Room 1\"}, {summary: \"Sample: dentist\", date: \"2030-01-04\", time: \"14:30\", allDay: false, location: \"\"}, {summary: \"Sample: public holiday\", date: \"2030-01-06\", time: \"\", allDay: true, location: \"\"}], count: 3, source: \"sample\", sample: true, stale: false}, 5)\nroot = Stack([head, list])\nhead = Stack([CardHeader(\"Calendar\", \"Next events\"), badge], \"row\", \"m\", \"center\", \"between\")\nbadge = cal.sample ? Tag(\"SAMPLE\", null, \"sm\", \"warning\") : (cal.stale ? Tag(\"STALE\", null, \"sm\", \"neutral\") : Tag(\"LIVE\", null, \"sm\", \"success\"))\nlist = cal.count == 0 ? TextContent(\"No upcoming event.\") : EntityList(@Each(cal.events, \"e\", {left: e.summary, right: e.allDay ? e.date : e.date + \" \" + e.time}))\n",
+  "state": {},
+  "window": {
+    "w": 380,
+    "h": 320
+  },
+  "libraryId": "openui-default"
+}

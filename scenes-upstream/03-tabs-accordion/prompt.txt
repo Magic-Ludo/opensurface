@@ -1,0 +1,1 @@
+A help page for an app with three tabs (getting started, pricing, shortcuts) and, below, frequently asked questions that open one at a time.

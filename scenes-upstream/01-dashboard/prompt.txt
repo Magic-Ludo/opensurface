@@ -1,0 +1,1 @@
+A sales dashboard for a small online shop: three headline figures, monthly revenue by channel as bars, visitors over time as lines, the split of orders by country as a donut, and a table of the latest orders with their status.

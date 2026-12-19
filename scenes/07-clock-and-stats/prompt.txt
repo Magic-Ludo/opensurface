@@ -1,0 +1,1 @@
+A real-time clock with the system statistics: CPU, memory and disk.

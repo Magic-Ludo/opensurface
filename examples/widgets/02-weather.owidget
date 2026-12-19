@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "02-weather",
+  "prompt": "The weather for my city: now, today's range and the next three days.",
+  "source": "w = Query(\"weather.now\", {}, {city: \"Sample City\", description: \"Partly cloudy\", temperature: 18, unit: \"°C\", apparent: 17, humidity: 60, windSpeed: 12, windUnit: \"km/h\", high: 21, low: 12, forecast: [{date: \"Day 1\", description: \"Partly cloudy\", high: 21, low: 12}, {date: \"Day 2\", description: \"Light rain\", high: 19, low: 11}, {date: \"Day 3\", description: \"Sunny\", high: 22, low: 10}], attribution: \"Sample data, not a forecast\", sample: true, stale: false}, 5)\nroot = Stack([head, now, facts, days, foot])\nhead = Stack([CardHeader(w.city, \"Weather\"), badge], \"row\", \"m\", \"center\", \"between\")\nbadge = w.sample ? Tag(\"SAMPLE\", null, \"sm\", \"warning\") : (w.stale ? Tag(\"STALE\", null, \"sm\", \"neutral\") : Tag(\"LIVE\", null, \"sm\", \"success\"))\nnow = TextContent(@Round(w.temperature, 1) + \" \" + w.unit + \"  \" + w.description, \"large-heavy\")\nfacts = TextContent(\"Feels like \" + @Round(w.apparent, 1) + \", humidity \" + w.humidity + \" %, wind \" + @Round(w.windSpeed, 0) + \" \" + w.windUnit + \", today \" + @Round(w.low, 0) + \" / \" + @Round(w.high, 0))\ndays = Card([CardHeader(\"Next days\"), EntityList(@Each(w.forecast, \"d\", {left: d.date + \"  \" + d.description, right: @Round(d.low, 0) + \" / \" + @Round(d.high, 0) + \" \" + w.unit}))])\nfoot = TextContent(w.attribution, \"small\")\n",
+  "state": {},
+  "window": {
+    "w": 360,
+    "h": 440
+  },
+  "libraryId": "openui-default"
+}

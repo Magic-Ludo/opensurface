@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <id>tag:github.com,2008:/o/r/commits/main</id>
+  <title>Recent Commits to r:main</title>
+  <updated>2030-11-25T08:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Grit::Commit/abc</id>
+    <link type="text/html" rel="alternate" href="https://github.com/o/r/commit/abc"/>
+    <title>Fix the thing</title>
+    <updated>2030-11-25T08:00:00Z</updated>
+    <author><name>carol</name></author>
+  </entry>
+</feed>

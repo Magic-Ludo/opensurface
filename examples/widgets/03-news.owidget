@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "03-news",
+  "prompt": "The latest headlines of my news feed.",
+  "source": "news = Query(\"news.latest\", {}, {title: \"Sample feed\", items: [{title: \"Sample headline: a native renderer ships\", date: \"2030-01-03\", time: \"09:00\"}, {title: \"Sample headline: widgets are data, not code\", date: \"2030-01-02\", time: \"17:30\"}, {title: \"Sample headline: private links stay in the environment\", date: \"2030-01-01\", time: \"08:15\"}], count: 3, sample: true, stale: false}, 5)\nroot = Stack([head, list])\nhead = Stack([CardHeader(\"News\", news.title), badge], \"row\", \"m\", \"center\", \"between\")\nbadge = news.sample ? Tag(\"SAMPLE\", null, \"sm\", \"warning\") : (news.stale ? Tag(\"STALE\", null, \"sm\", \"neutral\") : Tag(\"LIVE\", null, \"sm\", \"success\"))\nlist = news.count == 0 ? TextContent(\"The feed has no items.\") : ListBlock(@Each(news.items, \"it\", ListItem(it.title, it.date + \" \" + it.time)), \"number\", \"small\")\n",
+  "state": {},
+  "window": {
+    "w": 400,
+    "h": 380
+  },
+  "libraryId": "openui-default"
+}

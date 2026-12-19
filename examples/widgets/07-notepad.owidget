@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "07-notepad",
+  "prompt": "A notepad that keeps my text between sessions.",
+  "source": "$draft = \"\"\nnote = Query(\"notes.read\", {}, {text: \"Sample note: this is where your text will appear.\", bytes: 49, maxBytes: 16384, sample: true, stale: false}, 5)\nsaveM = Mutation(\"notes.write\", {text: $draft})\nroot = Stack([head, saved, status, noteInput, buttons])\nhead = Stack([CardHeader(\"Notepad\", \"Kept on this computer\"), badge], \"row\", \"m\", \"center\", \"between\")\nbadge = note.sample ? Tag(\"SAMPLE\", null, \"sm\", \"warning\") : (note.stale ? Tag(\"STALE\", null, \"sm\", \"neutral\") : Tag(\"LIVE\", null, \"sm\", \"success\"))\nsaved = Card([CardHeader(\"Saved note\"), TextContent(note.text == \"\" ? \"(empty)\" : note.text)])\nstatus = TextContent(note.sample ? \"Sample data: the notes connector is off, nothing is saved.\" : note.bytes + \" of \" + note.maxBytes + \" bytes used\", \"small\")\nnoteInput = TextArea(\"draft\", \"Write here, then Save\", 6, {maxLength: 16384}, $draft)\nbuttons = Buttons([Button(\"Edit saved note\", Action([@Set($draft, note.text)]), \"secondary\"), saveButton])\nsaveButton = Button(\"Save\", Action([@Run(saveM), @Run(note)]), \"primary\")\n",
+  "state": {},
+  "window": {
+    "w": 400,
+    "h": 420
+  },
+  "libraryId": "openui-default"
+}

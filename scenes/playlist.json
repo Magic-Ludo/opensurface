@@ -1,0 +1,13 @@
+{
+  "title": "OpenSurface streaming demo",
+  "scenes": [
+    {"path": "../scenes-upstream/01-dashboard",      "title": "Sales dashboard",   "origin": "upstream"},
+    {"path": "../scenes-upstream/05-system-monitor", "title": "System monitor",    "origin": "upstream", "featured": true},
+    {"path": "../scenes-upstream/09-task-board",     "title": "Task board",        "origin": "authored"},
+    {"path": "../scenes-upstream/02-signup-form",    "title": "Conference sign-up", "origin": "upstream"},
+    {"path": "../scenes-upstream/07-support-ticket", "title": "Support ticket",    "origin": "authored"},
+    {"path": "../scenes-upstream/04-markdown",       "title": "Release notes",     "origin": "upstream"},
+    {"path": "../scenes-upstream/08-launch-plan",    "title": "Launch plan",       "origin": "authored"},
+    {"path": "../scenes-upstream/06-collections",    "title": "Getting started",   "origin": "authored"}
+  ]
+}

@@ -1,0 +1,1 @@
+A currency converter from euros to dollars, with the amount to enter and the target currency to choose.

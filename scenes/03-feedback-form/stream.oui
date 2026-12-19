@@ -1,0 +1,6 @@
+$kind = "idea"
+root = Card("Your feedback matters", [Form("feedback", [Input("name", "Your name"), Input("email", "E-mail address"), Select("kind", [idea, bug, praise], $kind), Input("message", "Your message"), Button("Send", @Set($sent, true), "primary")]), status])
+idea = SelectItem("idea", "An idea")
+bug = SelectItem("bug", "A problem")
+praise = SelectItem("thanks", "A thank-you")
+status = $sent ? Tag("Thanks, it is sent", "green") : Text("All fields are optional")

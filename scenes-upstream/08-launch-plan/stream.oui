@@ -1,0 +1,8 @@
+// authored by us (not an upstream scene)
+root = Stack([head, warn, timeline, tags, slides, rollout])
+head = CardHeader("Launch plan", "Version 1.0, four weeks")
+warn = TextCallout("warning", "Feature freeze in 5 days", "After Friday only fixes are merged.")
+timeline = Card([CardHeader("Timeline"), Steps([StepsItem("Week 1: freeze", "No new features, triage the backlog"), StepsItem("Week 2: beta", "Ten testers, daily builds"), StepsItem("Week 3: docs", "Guides, examples and the video"), StepsItem("Week 4: launch", "Tag, publish, announce")])])
+tags = TagBlock(["engine", "renderer", "docs", "video", "tests"], "md")
+slides = Carousel([[TextContent("Top risks", "large-heavy"), Table([Col("Risk", ["Late fixes", "Flaky test", "Missing docs"]), Col("Impact", ["high", "medium", "low"])])], [TextContent("Open tasks", "large-heavy"), BarChart(["W1", "W2", "W3", "W4"], [Series("Left", [24, 15, 7, 0])], "grouped", "Week", "tasks", 160)]])
+rollout = Card([CardHeader("Choose the rollout"), Form("rollout", Buttons([Button("Confirm", null, "primary")]), [FormControl("Strategy", OptionCards("strategy", "single", [OptionCard("all", "Everyone", "One day, all users"), OptionCard("staged", "Staged", "10%, 50%, then 100%"), OptionCard("beta", "Beta only", "Opt-in testers first")], null, "staged"))])])

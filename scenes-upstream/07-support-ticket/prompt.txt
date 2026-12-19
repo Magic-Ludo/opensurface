@@ -1,0 +1,1 @@
+A support-ticket form with validation rules: a required e-mail, a subject of 8 to 80 characters, a priority picked from option cards, the affected areas as chips, required details, and a numbered list of what happens next.

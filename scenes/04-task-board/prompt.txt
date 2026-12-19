@@ -1,0 +1,1 @@
+A task tracking board for the week, with owner and status, and a summary at the top.

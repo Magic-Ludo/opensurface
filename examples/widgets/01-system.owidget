@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "01-system",
+  "prompt": "A small system monitor: the time, and CPU, memory and disk usage.",
+  "source": "now = Query(\"clock.now\", {}, {text: \"--:--:--\", date: \"\", weekday: \"\", zone: \"\"}, 1)\ncpu = Query(\"system.cpu\", {}, {percent: 0}, 2)\nmem = Query(\"system.memory\", {}, {percent: 0}, 2)\ndisk = Query(\"system.disk\", {}, {percent: 0}, 5)\nroot = Stack([head, clock, usageCard])\nhead = CardHeader(\"System\", now.weekday + \" \" + now.date + \" \" + now.zone)\nclock = TextContent(now.text, \"large-heavy\")\nusageCard = Card([CardHeader(\"Usage\", \"Percent of capacity\"), usage])\nusage = BarChart([\"CPU\", \"Memory\", \"Disk\"], [Series(\"Usage\", [@Round(cpu.percent, 1), @Round(mem.percent, 1), @Round(disk.percent, 1)])], \"grouped\", \"\", \"%\", 150)\n",
+  "state": {},
+  "window": {
+    "w": 340,
+    "h": 400
+  },
+  "libraryId": "openui-default"
+}

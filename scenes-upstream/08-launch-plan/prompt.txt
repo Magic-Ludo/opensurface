@@ -1,0 +1,1 @@
+A launch plan for version 1.0: a freeze warning, the four-week timeline as steps, topic tags, a carousel of risks and burn-down, and option cards to choose the rollout.

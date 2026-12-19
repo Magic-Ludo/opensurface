@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rss [ <!ENTITY xxe SYSTEM "file:///etc/passwd"> <!ENTITY lol "lollollol"> ]>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Test &amp; News</title>
+    <link>https://news.example.test/</link>
+    <description>Fixture feed</description>
+    <item>
+      <title><![CDATA[First <b>story</b> & more]]></title>
+      <link>https://news.example.test/1</link>
+      <pubDate>Tue, 03 Dec 2030 10:30:00 GMT</pubDate>
+      <description><![CDATA[<p>Hello <a href="https://x.test">world</a>&nbsp;this is the <em>first</em> summary.</p>]]></description>
+    </item>
+    <item>
+      <title>Second &#233;t&#xE9; &lt;story&gt; &xxe; &lol;</title>
+      <link>https://news.example.test/2</link>
+      <pubDate>Mon, 02 Dec 2030 08:00:00 +0200</pubDate>
+      <description>Plain &amp; simple</description>
+    </item>
+    <item>
+      <title>Third without link</title>
+      <description>No link, no date</description>
+    </item>
+    <item>
+      <title>Fourth with a javascript link</title>
+      <link>javascript:alert(1)</link>
+      <pubDate>garbage date</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/o/r/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/o/r/releases"/>
+  <title>Release notes from r</title>
+  <updated>2030-11-20T12:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1/v2.0.0</id>
+    <updated>2030-11-20T12:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/o/r/releases/tag/v2.0.0"/>
+    <title>v2.0.0</title>
+    <content type="html">&lt;p&gt;Big release&lt;/p&gt;</content>
+    <author><name>alice</name></author>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1/v1.9.0</id>
+    <updated>2030-10-01T12:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/o/r/releases/tag/v1.9.0"/>
+    <title>v1.9.0</title>
+    <author><name>bob</name></author>
+  </entry>
+</feed>

@@ -1,0 +1,7 @@
+$choice = "b"
+root = Stack([Text("Every component", "heading"), Text(@Upper("text, tags, metrics, form, table")), tags, Metric("Metric", 128), Card("Card", [Text("Card content")]), Form("demo", [Input("who", "A field", ""), Select("choice", [x, y], $choice), Button("Validate", @Set($choice, "a"), "primary"), Button("Cancel", @Set($choice, "b"), "secondary")]), Table([k, v])], "column")
+tags = Stack([Tag("gray", "gray"), Tag("green", "green"), Tag("red", "red")], "row")
+x = SelectItem("a", "Choice A")
+y = SelectItem("b", "Choice B")
+k = Col("Key", ["alpha", "beta"])
+v = Col("Value", [1, 2])

@@ -1,0 +1,9 @@
+root = Stack([Text("Week 51", "heading"), summary, Table([title, owner, status, days])], "column")
+summary = Stack([Metric("Total", @Count(titles)), Metric("Done", @Count(@Filter(statuses, "", "==", "done"))), Metric("Days left", @Sum(left))], "row")
+titles = ["Parser", "FLTK rendering", "Demo mode", "Video"]
+statuses = ["done", "done", "in progress", "to do"]
+left = [0, 0, 2, 3]
+title = Col("Task", titles)
+owner = Col("Owner", ["Ludovic", "Ludovic", "Ludovic", "Ludovic"])
+status = Col("Status", statuses)
+days = Col("Days left", left)

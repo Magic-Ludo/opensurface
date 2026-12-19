@@ -1,0 +1,4 @@
+root = Stack([Text("Releases", "heading"), Stack([a, b, c], "row")], "column")
+a = Card("v0.3", [Tag("stable", "green"), Text("Full component rendering"), Button("Copy", @CopyToClipboard("v0.3"), "secondary")])
+b = Card("v0.4", [Tag("beta", "gray"), Text("Themes and floating window"), Button("Copy", @CopyToClipboard("v0.4"), "secondary")])
+c = Card("v0.2", [Tag("withdrawn", "red"), Text("First prototype"), Button("Copy", @CopyToClipboard("v0.2"), "secondary")])

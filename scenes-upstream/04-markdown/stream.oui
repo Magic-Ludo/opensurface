@@ -1,0 +1,6 @@
+root = Stack([notes, callout, sep, fine, actions])
+notes = MarkDownRenderer("# Release 0.4\n\nThis release renders the **upstream OpenUI library** natively. Text can be *italic*, **bold** or ***both***, with `inline code`.\n\n## What is new\n\n- Charts drawn without a browser\n- Forms with radio, checkbox and switch groups\n- Tabs and accordions\n  - they keep their state across updates\n\n## Fixed\n\n1. Long words now wrap\n2. HTML such as <b>this</b> stays plain text\n\n> Upgrade note: reload your pinned widgets once.\n\n```\ncmake --build build -j\n```", "card")
+callout = Callout("warning", "Breaking change", "The `Text` component now reads *value*, as upstream does.")
+sep = Separator()
+fine = TextContent("Measured on Linux under Xvfb.", "small")
+actions = Buttons([Button("Tell me more", Action([@ToAssistant("What else changed in 0.4?")]), "primary"), Button("Later", null, "tertiary")])

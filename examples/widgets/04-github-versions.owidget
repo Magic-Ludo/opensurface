@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "04-github-versions",
+  "prompt": "The latest releases of the GitHub projects I follow.",
+  "source": "rel = Query(\"github.releases\", {}, {items: [{repo: \"owner/project\", title: \"v2.1.0\", date: \"2030-01-03\"}, {repo: \"owner/project\", title: \"v2.0.0\", date: \"2029-12-12\"}, {repo: \"owner/library\", title: \"v0.9.4\", date: \"2029-11-30\"}], count: 3, sample: true, stale: false}, 5)\nroot = Stack([head, list])\nhead = Stack([CardHeader(\"Releases\", \"Latest versions\"), badge], \"row\", \"m\", \"center\", \"between\")\nbadge = rel.sample ? Tag(\"SAMPLE\", null, \"sm\", \"warning\") : (rel.stale ? Tag(\"STALE\", null, \"sm\", \"neutral\") : Tag(\"LIVE\", null, \"sm\", \"success\"))\nlist = rel.count == 0 ? TextContent(\"No release found.\") : EntityList(@Each(rel.items, \"r\", {left: r.repo + \"  \" + r.date, right: r.title}), \"default\", {left: \"Repository\", right: \"Version\"})\n",
+  "state": {},
+  "window": {
+    "w": 400,
+    "h": 320
+  },
+  "libraryId": "openui-default"
+}

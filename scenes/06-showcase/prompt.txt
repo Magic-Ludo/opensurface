@@ -1,0 +1,1 @@
+Show me every available component in a single interface.

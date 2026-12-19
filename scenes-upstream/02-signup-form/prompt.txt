@@ -1,0 +1,1 @@
+A sign-up form for a developer conference: name, e-mail, password, ticket type, how many days, topics of interest, meal preference, notification switches and a free-text comment, with a submit and a cancel button.

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Atom Fixture</title>
+  <updated>2030-12-03T10:00:00Z</updated>
+  <id>tag:example.test,2030:feed</id>
+  <entry>
+    <title type="html">Entry &lt;b&gt;one&lt;/b&gt;</title>
+    <link rel="self" href="https://example.test/self/1"/>
+    <link rel="alternate" type="text/html" href="https://example.test/e/1"/>
+    <id>tag:example.test,2030:1</id>
+    <updated>2030-12-03T10:00:00+01:00</updated>
+    <summary>Summary one</summary>
+  </entry>
+  <entry>
+    <title>Entry two</title>
+    <link href="https://example.test/e/2"/>
+    <id>tag:example.test,2030:2</id>
+    <published>2030-12-01T09:00:00Z</published>
+    <updated>2030-12-02T09:00:00Z</updated>
+    <content type="html">&lt;p&gt;Body &amp;amp; two&lt;/p&gt;</content>
+  </entry>
+</feed>

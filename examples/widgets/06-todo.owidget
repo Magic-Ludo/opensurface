@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "06-todo",
+  "prompt": "A to-do list I can add to, tick off and delete from.",
+  "source": "$newText = \"\"\n$sel = 0\ntodos = Query(\"todo.list\", {}, {items: [{id: 1, text: \"Sample task: write the report\", done: false}, {id: 2, text: \"Sample task: book the train\", done: true}, {id: 3, text: \"Sample task: call the plumber\", done: false}], count: 3, openCount: 2, doneCount: 1, sample: true, stale: false}, 5)\naddM = Mutation(\"todo.add\", {text: $newText})\ntoggleM = Mutation(\"todo.toggle\", {id: $sel})\nremoveM = Mutation(\"todo.remove\", {id: $sel})\nclearM = Mutation(\"todo.clear_done\", {})\nroot = Stack([head, form, list, clear])\nhead = Stack([CardHeader(\"To do\", todos.openCount + \" open, \" + todos.doneCount + \" done\"), badge], \"row\", \"m\", \"center\", \"between\")\nbadge = todos.sample ? Tag(\"SAMPLE\", null, \"sm\", \"warning\") : (todos.stale ? Tag(\"STALE\", null, \"sm\", \"neutral\") : Tag(\"LIVE\", null, \"sm\", \"success\"))\naddInput = Input(\"newText\", \"What needs doing?\", \"text\", {required: true, maxLength: 200}, $newText)\naddButton = Button(\"Add\", Action([@Run(addM), @Run(todos), @Reset($newText)]), \"primary\")\nform = Form(\"add\", Buttons([addButton]), [FormControl(\"New task\", addInput)])\nlist = todos.count == 0 ? TextContent(\"Nothing to do.\") : Table([Col(\"Task\", @Each(todos.items, \"t\", t.done ? \"(done) \" + t.text : t.text)), Col(\"\", @Each(todos.items, \"t\", Button(t.done ? \"Undo\" : \"Done\", Action([@Set($sel, t.id), @Run(toggleM), @Run(todos)]), \"secondary\", \"normal\", \"extra-small\")), \"action\"), Col(\"\", @Each(todos.items, \"t\", Button(\"Delete\", Action([@Set($sel, t.id), @Run(removeM), @Run(todos)]), \"tertiary\", \"destructive\", \"extra-small\")), \"action\")])\nclear = Button(\"Clear done tasks\", Action([@Run(clearM), @Run(todos)]), \"tertiary\", \"normal\", \"small\")\n",
+  "state": {},
+  "window": {
+    "w": 420,
+    "h": 460
+  },
+  "libraryId": "openui-default"
+}

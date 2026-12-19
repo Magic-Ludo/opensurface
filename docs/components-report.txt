@@ -1,0 +1,126 @@
+Components report (English)
+Library: libraries/openui-default.library.json
+Root: Stack
+
+MEASURED counts
+Names in "components": 82
+Names in schema "properties": 82
+Names parsed by openui::Library::fromJson: 82
+Names in "componentGroups" (with duplicates): 82
+Unique names in "componentGroups": 82
+Registered in the FLTK registry: 48 of 82
+Not registered: 34
+
+MEASURED per-group counts (group: total, registered)
+Layout: 10, 9
+Content: 11, 6
+Tables: 3, 2
+Charts (2D): 6, 3
+Charts (1D): 4, 2
+Charts (Scatter): 3, 0
+Forms: 19, 18
+Buttons: 3, 2
+Data Display: 6, 5
+Cards: 17, 1
+
+82 or 86 names (MEASURED against this file)
+This file contains 82 names, so it is openuiLibrary (82), not the 86-name union.
+The 86-name union is these 82 plus the 4 openuiChatLibrary-only names below.
+FollowUpBlock: in components=no, in componentGroups=no, in schema properties=no, registered=no
+FollowUpItem: in components=no, in componentGroups=no, in schema properties=no, registered=no
+SectionBlock: in components=no, in componentGroups=no, in schema properties=no, registered=no
+SectionItem: in components=no, in componentGroups=no, in schema properties=no, registered=no
+Names outside the 82 in this file: FollowUpBlock, FollowUpItem, SectionBlock, SectionItem
+Names registered by a source registration line but not in this library: Metric
+
+Table (group, name, registered, ignored props)
+Ignored props are INFERRED, not measured (see the header note of tools/components_report.cpp).
+Group | Name | Registered | Ignored props (INFERRED)
+Layout | Stack | yes | -
+Layout | Tabs | yes | -
+Layout | TabItem | yes | -
+Layout | Accordion | yes | -
+Layout | AccordionItem | yes | -
+Layout | Steps | yes | -
+Layout | StepsItem | yes | -
+Layout | Carousel | yes | -
+Layout | Separator | yes | decorative
+Layout | Modal | no | n/a (not registered)
+Content | Card | yes | -
+Content | CardHeader | yes | -
+Content | TextContent | yes | -
+Content | MarkDownRenderer | yes | -
+Content | Callout | yes | -
+Content | TextCallout | yes | -
+Content | Image | no | n/a (not registered)
+Content | ImageBlock | no | n/a (not registered)
+Content | ImageGallery | no | n/a (not registered)
+Content | CodeBlock | no | n/a (not registered)
+Content | InlineHeader | no | n/a (not registered)
+Tables | Table | yes | -
+Tables | Col | yes | -
+Tables | EditableTable | no | n/a (not registered)
+Charts (2D) | BarChart | yes | stackGroups
+Charts (2D) | LineChart | yes | -
+Charts (2D) | AreaChart | no | n/a (not registered)
+Charts (2D) | RadarChart | no | n/a (not registered)
+Charts (2D) | HorizontalBarChart | no | n/a (not registered)
+Charts (2D) | Series | yes | -
+Charts (1D) | PieChart | yes | -
+Charts (1D) | RadialChart | no | n/a (not registered)
+Charts (1D) | SingleStackedBarChart | no | n/a (not registered)
+Charts (1D) | Slice | yes | -
+Charts (Scatter) | ScatterChart | no | n/a (not registered)
+Charts (Scatter) | ScatterSeries | no | n/a (not registered)
+Charts (Scatter) | Point | no | n/a (not registered)
+Forms | Form | yes | -
+Forms | FormControl | yes | -
+Forms | Label | yes | -
+Forms | Input | yes | -
+Forms | TextArea | yes | -
+Forms | Select | yes | -
+Forms | SelectItem | yes | -
+Forms | DatePicker | no | n/a (not registered)
+Forms | Slider | yes | -
+Forms | CheckBoxGroup | yes | -
+Forms | CheckBoxItem | yes | -
+Forms | RadioGroup | yes | -
+Forms | RadioItem | yes | -
+Forms | SwitchGroup | yes | -
+Forms | SwitchItem | yes | -
+Forms | Chips | yes | rules
+Forms | ChipItem | yes | icon
+Forms | OptionCards | yes | rules
+Forms | OptionCard | yes | topContent
+Buttons | Button | yes | -
+Buttons | Buttons | yes | -
+Buttons | IconButton | no | n/a (not registered)
+Data Display | TagBlock | yes | -
+Data Display | Tag | yes | icon
+Data Display | Icon | no | n/a (not registered)
+Data Display | EntityList | yes | -
+Data Display | ListBlock | yes | -
+Data Display | ListItem | yes | -
+Cards | SnippetCardBlock | no | n/a (not registered)
+Cards | SnippetCardItem | no | n/a (not registered)
+Cards | OverviewCardBlock | no | n/a (not registered)
+Cards | OverviewCardItem | no | n/a (not registered)
+Cards | ContextCardBlock | no | n/a (not registered)
+Cards | ContextCardItem | no | n/a (not registered)
+Cards | CompositeCardBlock | no | n/a (not registered)
+Cards | CompositeCardItem | no | n/a (not registered)
+Cards | VisualCardBlock | no | n/a (not registered)
+Cards | VisualCardItem | no | n/a (not registered)
+Cards | Text | yes | -
+Cards | BoldText | no | n/a (not registered)
+Cards | IconText | no | n/a (not registered)
+Cards | ImageText | no | n/a (not registered)
+Cards | ImageTextLarge | no | n/a (not registered)
+Cards | MetricIndicatorInline | no | n/a (not registered)
+Cards | MetricIndicatorWithStrikethrough | no | n/a (not registered)
+
+Totals (MEASURED)
+Total names: 82
+Registered: 48
+Not registered: 34
+No faithful/partial classification is made: it cannot be measured by this tool.

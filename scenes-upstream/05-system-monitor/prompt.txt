@@ -1,0 +1,1 @@
+A live system monitor: current CPU, memory and disk usage as bars, the disk split as a donut, and the local time, refreshed from the host tools.

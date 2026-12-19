@@ -1,0 +1,52 @@
+# Dossiers de build CMake (build/, build-win/, etc. ; FLTK est téléchargé dedans)
+/build/
+/build-win/
+/build*/
+/out/
+
+# Archives produites par scripts/package.sh
+/dist/
+
+# Fichiers CMake générés (en cas de build in-source)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+CMakeUserPresets.json
+compile_commands.json
+_deps/
+/Testing/
+
+# Objets, bibliothèques, exécutables (Linux et Windows/MinGW)
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.exe
+*.pdb
+*.gch
+*.pch
+
+# Tests et débogage
+__pycache__/
+*.pyc
+*.log
+*.ppm
+core.[0-9]*
+*.core
+
+# Secrets (la clé API passe par OPENSURFACE_LLM_API_KEY)
+.env
+.env.*
+
+# Éditeurs et outils
+.vscode/
+.idea/
+.cache/
+.claude/settings.local.json
+*.swp
+*~
+.DS_Store

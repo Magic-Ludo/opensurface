@@ -1,0 +1,11 @@
+// authored by us (not an upstream scene)
+root = Stack([head, summary, board])
+head = CardHeader("Week 51", "Tasks, owners and what is left")
+summary = Stack([m1, m2, m3], "row", "m", "stretch", "start", true)
+m1 = Card([TextContent("Tasks", "small"), TextContent("" + @Count(titles), "large-heavy")])
+m2 = Card([TextContent("Done", "small"), TextContent("" + @Count(@Filter(statuses, "", "==", "done")), "large-heavy")])
+m3 = Card([TextContent("Days left", "small"), TextContent("" + @Sum(left), "large-heavy")])
+board = Card([CardHeader("Board"), Table([Col("Task", titles), Col("Owner", ["Ada", "Grace", "Linus", "Ada", "Grace", "Linus", "Ada", "Grace"]), Col("Status", statuses), Col("Days left", left, "number")])])
+titles = ["Parser", "Evaluator", "Charts", "Forms", "Streaming demo", "Docs", "Video", "Release"]
+statuses = ["done", "done", "done", "done", "in progress", "in progress", "to do", "to do"]
+left = [0, 0, 0, 0, 1, 2, 2, 1]

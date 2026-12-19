@@ -1,0 +1,1 @@
+A getting-started page: a success callout, the three setup steps, a feature list with numbered rows, key facts as label/value rows, topic tags, a two-slide carousel, and a plan picker with chips and selectable cards.

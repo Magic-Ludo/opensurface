@@ -1,0 +1,11 @@
+$amount = "100"
+$currency = "USD"
+root = Card("Converter", [intro, Input("amount", "Amount in euros", $amount), Select("currency", [usd, gbp, chf], $currency), out, Button("Copy the result", @CopyToClipboard(out2), "secondary")])
+intro = Text("Fixed demo rates")
+usd = SelectItem("USD", "US dollar")
+gbp = SelectItem("GBP", "Pound sterling")
+chf = SelectItem("CHF", "Swiss franc")
+rate = $currency == "USD" ? 1.08 : ($currency == "GBP" ? 0.85 : 0.94)
+result = @Round($amount * rate, 2)
+out = Text("= " + result + " " + $currency, "heading")
+out2 = result + " " + $currency

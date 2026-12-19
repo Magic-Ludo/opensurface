@@ -1,0 +1,1 @@
+Release notes for version 0.4, written in Markdown: a title, a summary, what is new, what was fixed, an upgrade note and two action buttons.

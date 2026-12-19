@@ -1,0 +1,8 @@
+now = Query("clock.now", {}, {text: "--:--:--", date: ""}, 1)
+cpu = Query("system.cpu", {}, {percent: 0}, 2)
+mem = Query("system.memory", {}, {percent: 0}, 2)
+disk = Query("system.disk", {}, {percent: 0}, 5)
+root = Stack([Text("Clock and statistics", "heading"), clockText, gauges, note], "column")
+clockText = Text(now.date + " " + now.text, "heading")
+gauges = Stack([Metric("CPU %", @Round(cpu.percent, 1)), Metric("Memory %", @Round(mem.percent, 1)), Metric("Disk %", @Round(disk.percent, 1))], "row")
+note = Text("Read-only host data, refreshed automatically")

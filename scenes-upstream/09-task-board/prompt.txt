@@ -1,0 +1,1 @@
+A task board for the week: three summary figures computed from the data, then a table of eight tasks with owner, status and days left.

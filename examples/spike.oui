@@ -1,0 +1,6 @@
+$volume = 40
+root = Stack([title, vol, readout, reset])
+title = Text("OpenSurface spike", "heading")
+vol = Slider("Volume", $volume, 0, 100)
+readout = Text("Volume: " + $volume + "%")
+reset = Button("Reset to 40", Set($volume, 40))
